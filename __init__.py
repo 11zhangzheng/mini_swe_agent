@@ -1,0 +1,2 @@
+"""Minimal SWE agent package."""
+
